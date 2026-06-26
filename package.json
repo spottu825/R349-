@@ -1,0 +1,25 @@
+{
+  "name": "r349",
+  "version": "0.1.0",
+  "description": "R349 Open Source Browser",
+  "author": "R349",
+  "main": "main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.r349.browser",
+    "productName": "R349",
+    "files": ["main/**/*","renderer/**/*","ai/**/*","mods/**/*"],
+    "extraResources": [{"from":"ai/","to":"ai/"}],
+    "win": {"target":"nsis","icon":"assets/icon.ico"},
+    "mac": {"target":"dmg","category":"public.app-category.utilities"},
+    "linux": {"target":["AppImage","deb"],"category":"Network"}
+  }
+}

@@ -1,0 +1,30 @@
+appId: com.r349.browser
+productName: R349
+copyright: Copyright © 2024 R349
+
+directories:
+  output: dist
+
+files:
+  - main/**/*
+  - renderer/**/*
+  - ai/**/*
+  - mods/**/*
+  - package.json
+
+extraResources:
+  - from: ai/
+    to: ai/
+
+win:
+  target: nsis
+
+mac:
+  target: dmg
+  category: public.app-category.utilities
+
+linux:
+  target:
+    - AppImage
+    - deb
+  category: Network
